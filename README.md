@@ -46,7 +46,7 @@ A simulation of Conway's Game of Life, a cellular automaton in which cells evolv
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Jeeshma6995/numpy
+git clone https://github.com/Jeeshma6995/numpy.git
 ```
 
 ### 2. Navigate to the project directory
@@ -62,9 +62,6 @@ Install the required Python libraries using:
 ```bash
 pip install numpy pandas matplotlib
 ```
-
----
-
 ## Usage
 
 ### Heatmap Generator
@@ -74,6 +71,7 @@ pip install numpy pandas matplotlib
 3. Run the Python script:
 
 ```bash
+cd heatmap_generator
 python main.py
 ```
 
@@ -85,6 +83,7 @@ python main.py
 2. Run the Python script:
 
 ```bash
+cd game_of_life
 python main.py
 ```
 
